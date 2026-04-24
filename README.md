@@ -28,7 +28,7 @@ The project uses a **1D Convolutional Autoencoder**:
 
 Install the required libraries:
 
-```bash
+``` bash
 pip install torch numpy pandas matplotlib
 To train the model and view the results:
 
@@ -57,10 +57,3 @@ Real-time Pipeline: The trained model includes a predict_denoising function that
 
 📅 Date
 April 2026
-
-Tips for Your README:
-Add an image: Save the final plot from your notebook (the one showing +3.72 dB SNR improvement) as result.png and add it to your README using:
-![Result](./result.png)
-This serves as visual proof of your project's performance.
-
-Explain itp: Briefly note that itp refers to the P-wave arrival time — useful for readers unfamiliar with geophysics.
